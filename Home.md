@@ -1,1 +1,1 @@
-[[blob/master/tmp/Screenshot_4.png|ALT TEXT]]
+[[https://github.com/Serg3/TestGuru/blob/master/tmp/Screenshot_4.png]]
